@@ -20,7 +20,7 @@
 
 <label class="text-area">
 	<span>{label}</span>
-	<textarea contenteditable {name} {placeholder} {disabled} maxlength={maxLength} bind:value
+	<textarea {name} {placeholder} {disabled} maxlength={maxLength} bind:value
 	></textarea>
 </label>
 

@@ -13,7 +13,7 @@
 	let { visible, title, content, onClickOk }: Props = $props();
 </script>
 
-<div class="dialog" class:visible hidden={!visible}>
+<div class="dialog" class:visible>
 	<div class="background"></div>
 	<dialog class="alert">
 		<h2>{title}</h2>

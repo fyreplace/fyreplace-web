@@ -8,7 +8,6 @@ export const GET = (() =>
 			details: [
 				{
 					appIDs: [env.PUBLIC_APPLE_APP_ID],
-					appID: env.PUBLIC_APPLE_APP_ID,
 					components: [
 						{
 							'/': '/*',
