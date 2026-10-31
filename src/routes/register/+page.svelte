@@ -1,15 +1,15 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { t } from 'i18next';
-	import { info } from '$lib/data/urls.json';
-	import { navigate, Destination } from '$lib/destinations';
-	import { DisplayableError } from '$lib/events';
-	import { call, getTokensClient, getUsersClient } from '$lib/openapi';
-	import type { ExplainedFailure, ViolationReport } from '$lib/openapi/generated';
-	import SavedValue from '$lib/components/saved-value.svelte';
-	import Logo from '$lib/components/branding/logo.svelte';
-	import Button from '$lib/components/inputs/button.svelte';
-	import TextField from '$lib/components/inputs/text-field.svelte';
+	import { info } from '#lib/data/urls.json';
+	import { navigate, Destination } from '#lib/destinations';
+	import { DisplayableError } from '#lib/events';
+	import { call, getTokensClient, getUsersClient } from '#lib/openapi';
+	import type { ExplainedFailure, ViolationReport } from '#lib/openapi/generated';
+	import SavedValue from '#lib/components/saved-value.svelte';
+	import Logo from '#lib/components/branding/logo.svelte';
+	import Button from '#lib/components/inputs/button.svelte';
+	import TextField from '#lib/components/inputs/text-field.svelte';
 
 	let username = $state('');
 	let email = $state('');
@@ -202,7 +202,7 @@
 </form>
 
 <style lang="scss">
-	@use '$lib/style/mixins';
+	@use '#lib/style/mixins' as mixins;
 
 	.destination {
 		width: 100%;

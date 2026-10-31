@@ -1,14 +1,14 @@
 <script lang="ts">
 	import { t } from 'i18next';
-	import { info } from '$lib/data/urls.json';
-	import { navigate, Destination } from '$lib/destinations';
-	import { DisplayableError } from '$lib/events';
-	import { call, getEmailsClient, getUsersClient } from '$lib/openapi';
-	import type { User } from '$lib/openapi/generated';
-	import SavedValue from '$lib/components/saved-value.svelte';
-	import List from '$lib/components/list.svelte';
-	import Button from '$lib/components/inputs/button.svelte';
-	import TextArea from '$lib/components/inputs/text-area.svelte';
+	import { info } from '#lib/data/urls.json';
+	import { navigate, Destination } from '#lib/destinations';
+	import { DisplayableError } from '#lib/events';
+	import { call, getEmailsClient, getUsersClient } from '#lib/openapi';
+	import type { User } from '#lib/openapi/generated';
+	import SavedValue from '#lib/components/saved-value.svelte';
+	import List from '#lib/components/list.svelte';
+	import Button from '#lib/components/inputs/button.svelte';
+	import TextArea from '#lib/components/inputs/text-area.svelte';
 	import EditableAvatar from './editable-avatar.svelte';
 
 	let isRegistering = $state(false);
@@ -208,7 +208,7 @@
 {/if}
 
 <style lang="scss">
-	@use '$lib/style/mixins';
+	@use '#lib/style/mixins' as mixins;
 
 	.destination {
 		width: 100%;

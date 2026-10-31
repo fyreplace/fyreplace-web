@@ -1,7 +1,7 @@
 <script lang="ts" generics="N extends keyof SavedValueKeys, T extends SavedValueKeys[N]">
 	import { onMount } from 'svelte';
-	import { getStoredItem, setStoredItem } from '$lib/storage';
-	import { StorageChange } from '$lib/events';
+	import { getStoredItem, setStoredItem } from '#lib/storage';
+	import { StorageChange } from '#lib/events';
 	import EventListener from './event-listener.svelte';
 
 	interface Props {

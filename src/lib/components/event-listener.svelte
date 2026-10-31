@@ -1,7 +1,7 @@
 <script lang="ts" generics="T">
 	import { onDestroy, onMount } from 'svelte';
-	import { browser } from '$app/environment';
-	import { eventBus, type Listener, type Class } from '$lib/events';
+	import { browser } from '$app/env';
+	import { eventBus, type Listener, type Class } from '#lib/events';
 
 	interface Props {
 		type: Class<T>;

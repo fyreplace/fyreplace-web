@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { t } from 'i18next';
-	import { navigate, Destination } from '$lib/destinations';
-	import { DisplayableError } from '$lib/events';
-	import { call, getTokensClient } from '$lib/openapi';
-	import SavedValue from '$lib/components/saved-value.svelte';
-	import Logo from '$lib/components/branding/logo.svelte';
-	import Button from '$lib/components/inputs/button.svelte';
-	import TextField from '$lib/components/inputs/text-field.svelte';
+	import { navigate, Destination } from '#lib/destinations';
+	import { DisplayableError } from '#lib/events';
+	import { call, getTokensClient } from '#lib/openapi';
+	import SavedValue from '#lib/components/saved-value.svelte';
+	import Logo from '#lib/components/branding/logo.svelte';
+	import Button from '#lib/components/inputs/button.svelte';
+	import TextField from '#lib/components/inputs/text-field.svelte';
 
 	let identifier = $state('');
 	let randomCode = $state('');
@@ -144,7 +144,7 @@
 </form>
 
 <style lang="scss">
-	@use '$lib/style/mixins';
+	@use '#lib/style/mixins' as mixins;
 
 	.destination {
 		width: 100%;

@@ -1,5 +1,5 @@
 import type { RequestHandler } from '@sveltejs/kit';
-import { env } from '$env/dynamic/public';
+import * as env from '$app/env/public';
 
 export const POST = (async (event) => {
 	if (!env.PUBLIC_SENTRY_DSN) {

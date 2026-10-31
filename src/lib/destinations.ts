@@ -1,11 +1,11 @@
 import type { Component } from 'svelte';
 import { goto } from '$app/navigation';
-import BellIcon from '$lib/components/icons/bell.svelte';
-import DocumentIcon from '$lib/components/icons/document.svelte';
-import HistoryIcon from '$lib/components/icons/history.svelte';
-import HomeIcon from '$lib/components/icons/home.svelte';
-import InventoryIcon from '$lib/components/icons/inventory.svelte';
-import PersonIcon from '$lib/components/icons/person.svelte';
+import BellIcon from '#lib/components/icons/bell.svelte';
+import DocumentIcon from '#lib/components/icons/document.svelte';
+import HistoryIcon from '#lib/components/icons/history.svelte';
+import HomeIcon from '#lib/components/icons/home.svelte';
+import InventoryIcon from '#lib/components/icons/inventory.svelte';
+import PersonIcon from '#lib/components/icons/person.svelte';
 
 let fakeNavigation = false;
 

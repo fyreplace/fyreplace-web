@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { t } from 'i18next';
-	import type { User } from '$lib/openapi/generated';
+	import type { User } from '#lib/openapi/generated';
 
 	interface Props {
 		user?: User | null;

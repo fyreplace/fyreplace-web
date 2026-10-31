@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { essentialDestinations, topLevelDestinations } from '$lib/destinations';
+	import { essentialDestinations, topLevelDestinations } from '#lib/destinations';
 	import Link from './link.svelte';
 
 	interface Props {
@@ -16,7 +16,7 @@
 </nav>
 
 <style lang="scss">
-	@use '$lib/style/mixins';
+	@use '#lib/style/mixins' as mixins;
 
 	.navigation {
 		box-sizing: border-box;

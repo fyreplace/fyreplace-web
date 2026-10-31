@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { t } from 'i18next';
-	import type { User } from '$lib/openapi/generated';
-	import Avatar from '$lib/components/avatar.svelte';
-	import ImagePicker from '$lib/components/inputs/image-picker.svelte';
-	import Icon from '$lib/components/icon.svelte';
-	import EditIcon from '$lib/components/icons/edit.svelte';
-	import Loader from '$lib/components/inputs/button/loader.svelte';
+	import type { User } from '#lib/openapi/generated';
+	import Avatar from '#lib/components/avatar.svelte';
+	import ImagePicker from '#lib/components/inputs/image-picker.svelte';
+	import Icon from '#lib/components/icon.svelte';
+	import EditIcon from '#lib/components/icons/edit.svelte';
+	import Loader from '#lib/components/inputs/button/loader.svelte';
 
 	interface Props {
 		user?: User | null;

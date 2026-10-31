@@ -1,10 +1,10 @@
 import { render, screen } from '@testing-library/svelte';
 import userEvent from '@testing-library/user-event';
 import { beforeEach, expect, test } from 'vitest';
-import { eventBus, DisplayableError, StoringEventBus } from '$lib/events';
-import FakeTokensEndpointApi from '$lib/openapi/fakes/tokens-endpoint';
-import FakeUsersEndpointApi from '$lib/openapi/fakes/users-endpoint';
-import { setUpTesting } from '$lib/utils';
+import { eventBus, DisplayableError, StoringEventBus } from '#lib/events';
+import FakeTokensEndpointApi from '#lib/openapi/fakes/tokens-endpoint';
+import FakeUsersEndpointApi from '#lib/openapi/fakes/users-endpoint';
+import { setUpTesting } from '#lib/utils';
 import Page from './+page.svelte';
 
 beforeEach(() => setUpTesting({ withToken: false }));

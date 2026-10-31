@@ -3,10 +3,15 @@
 /// <reference lib="esnext" />
 /// <reference lib="webworker" />
 
-import { build, files, version } from '$service-worker';
+import { assets, prerendered } from '$app/manifest';
+import { version } from '$app/env';
+import { resolve } from '$app/paths';
 
 const worker = self as unknown as ServiceWorkerGlobalScope;
-const assets = [...build, ...files];
+const assetsToCache = [
+	...assets.map((a) => resolve(a.path)),
+	...prerendered.map((p) => resolve(p.path))
+];
 const cacheKeyPrefix = 'svelte';
 const cacheKeySuffix = version;
 
@@ -19,7 +24,7 @@ async function getCacheKey() {
 async function onInstall() {
 	worker.skipWaiting();
 	const cache = await caches.open(await getCacheKey());
-	await cache.addAll(assets);
+	await cache.addAll(assetsToCache);
 }
 
 async function onActivate() {
@@ -34,7 +39,7 @@ async function onFetch(event: FetchEvent) {
 	const url = new URL(event.request.url);
 	const cache = await caches.open(await getCacheKey());
 
-	if (assets.includes(url.pathname)) {
+	if (assetsToCache.includes(resolve(url.pathname as never))) {
 		const response = await cache.match(url.pathname);
 
 		if (response) {

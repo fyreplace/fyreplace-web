@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { t } from 'i18next';
-	import { isTopLevelDestination, Destination } from '$lib/destinations';
-	import SavedValue from '$lib/components/saved-value.svelte';
-	import CurrentDestination from '$lib/components/current-destination.svelte';
-	import Icon from '$lib/components/icon.svelte';
+	import { isTopLevelDestination, Destination } from '#lib/destinations';
+	import SavedValue from '#lib/components/saved-value.svelte';
+	import CurrentDestination from '#lib/components/current-destination.svelte';
+	import Icon from '#lib/components/icon.svelte';
 
 	interface Props {
 		destination: Destination;
@@ -43,7 +43,7 @@
 </a>
 
 <style lang="scss">
-	@use '$lib/style/mixins';
+	@use '#lib/style/mixins' as mixins;
 
 	.link {
 		display: flex;

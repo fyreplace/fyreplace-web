@@ -1,4 +1,4 @@
-import { makeId } from '$lib/utils';
+import { makeId } from '#lib/utils';
 import type {
 	ApiResponse,
 	CreateEmailRequest,

@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { t } from 'i18next';
-	import { Destination } from '$lib/destinations';
-	import SavedValue from '$lib/components/saved-value.svelte';
-	import CurrentDestination from '$lib/components/current-destination.svelte';
+	import { Destination } from '#lib/destinations';
+	import SavedValue from '#lib/components/saved-value.svelte';
+	import CurrentDestination from '#lib/components/current-destination.svelte';
 
 	interface Props {
 		destinations: Destination[];
@@ -33,7 +33,7 @@
 </div>
 
 <style lang="scss">
-	@use '$lib/style/mixins';
+	@use '#lib/style/mixins' as mixins;
 
 	.segments {
 		position: relative;

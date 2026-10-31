@@ -59,9 +59,7 @@ export default class FakeTokensEndpointApi implements TokensEndpointApiInterface
 		throw new Error('Method not implemented.');
 	}
 
-	createNewTokenRequestOpts(
-		requestParameters: CreateNewTokenRequest
-	): Promise<RequestOpts> {
+	createNewTokenRequestOpts(requestParameters: CreateNewTokenRequest): Promise<RequestOpts> {
 		throw new Error('Method not implemented.');
 	}
 
@@ -72,9 +70,7 @@ export default class FakeTokensEndpointApi implements TokensEndpointApiInterface
 		throw new Error('Method not implemented.');
 	}
 
-	createTokenRequestOpts(
-		requestParameters: CreateTokenRequest
-	): Promise<RequestOpts> {
+	createTokenRequestOpts(requestParameters: CreateTokenRequest): Promise<RequestOpts> {
 		throw new Error('Method not implemented.');
 	}
 

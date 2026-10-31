@@ -19,7 +19,7 @@
 </table>
 
 <style lang="scss">
-	@use '$lib/style/mixins';
+	@use '#lib/style/mixins' as mixins;
 
 	@mixin borders {
 		:global(tr:first-child td) {

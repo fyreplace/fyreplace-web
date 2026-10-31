@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import { t } from 'i18next';
-	import Button from '$lib/components/inputs/button.svelte';
+	import Button from '#lib/components/inputs/button.svelte';
 
 	interface Props {
 		visible: boolean;
@@ -25,7 +25,7 @@
 </div>
 
 <style lang="scss">
-	@use '$lib/style/mixins';
+	@use '#lib/style/mixins' as mixins;
 
 	.dialog,
 	.background {

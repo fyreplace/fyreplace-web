@@ -2,12 +2,12 @@
 	import { type Snippet } from 'svelte';
 	import { t } from 'i18next';
 	import * as Sentry from '@sentry/sveltekit';
-	import { navigate, Destination } from '$lib/destinations';
-	import { DisplayableError } from '$lib/events';
-	import { getUsersClient } from '$lib/openapi';
-	import SavedValue from '$lib/components/saved-value.svelte';
-	import EventListener from '$lib/components/event-listener.svelte';
-	import CurrentDestination from '$lib/components/current-destination.svelte';
+	import { navigate, Destination } from '#lib/destinations';
+	import { DisplayableError } from '#lib/events';
+	import { getUsersClient } from '#lib/openapi';
+	import SavedValue from '#lib/components/saved-value.svelte';
+	import EventListener from '#lib/components/event-listener.svelte';
+	import CurrentDestination from '#lib/components/current-destination.svelte';
 	import Navigation from './navigation.svelte';
 	import TopBar from './top-bar.svelte';
 	import Dialog from './dialog.svelte';
@@ -87,8 +87,8 @@
 </div>
 
 <style lang="scss">
-	@use '$lib/style/mixins';
-	@use '$lib/style/values';
+	@use '#lib/style/mixins' as mixins;
+	@use '#lib/style/values' as *;
 
 	:global(:root),
 	:global(body) {

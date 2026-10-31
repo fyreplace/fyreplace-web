@@ -4,11 +4,9 @@ ENV ADAPTER_NODE=true
 ARG SENTRY_ORG
 ENV SENTRY_ORG=$SENTRY_ORG
 ARG SENTRY_PROJECT
-ENV SENTRY_PROJECT=$SENTRY_PROJECT
 ARG SENTRY_AUTH_TOKEN
-ENV SENTRY_AUTH_TOKEN=$SENTRY_AUTH_TOKEN
 
-RUN apt-get update; apt-get full-upgrade -y; apt-get install -y openjdk-17-jre-headless git
+RUN apt-get update; apt-get full-upgrade -y; apt-get install -y openjdk-25-jre-headless git
 WORKDIR /app
 
 COPY package.json package-lock.json ./

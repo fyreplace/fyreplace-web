@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { t } from 'i18next';
-	import { DisplayableError } from '$lib/events';
-	import { call, getEmailsClient } from '$lib/openapi';
-	import type { Email } from '$lib/openapi/generated';
-	import List from '$lib/components/list.svelte';
-	import Button from '$lib/components/inputs/button.svelte';
-	import TextField from '$lib/components/inputs/text-field.svelte';
+	import { DisplayableError } from '#lib/events';
+	import { call, getEmailsClient } from '#lib/openapi';
+	import type { Email } from '#lib/openapi/generated';
+	import List from '#lib/components/list.svelte';
+	import Button from '#lib/components/inputs/button.svelte';
+	import TextField from '#lib/components/inputs/text-field.svelte';
 
 	type EmailAndCode = {
 		email: Email;
@@ -156,7 +156,7 @@
 </div>
 
 <style lang="scss">
-	@use '$lib/style/mixins';
+	@use '#lib/style/mixins' as mixins;
 
 	.destination {
 		width: 100%;

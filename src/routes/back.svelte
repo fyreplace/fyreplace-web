@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { t } from 'i18next';
-	import Icon from '$lib/components/icon.svelte';
-	import Back from '$lib/components/icons/back.svelte';
+	import Icon from '#lib/components/icon.svelte';
+	import Back from '#lib/components/icons/back.svelte';
 
 	function goBack(event: MouseEvent) {
 		event.preventDefault();

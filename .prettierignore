@@ -2,3 +2,7 @@
 package-lock.json
 pnpm-lock.yaml
 yarn.lock
+
+# Generated files
+.devcontainer/devcontainer-lock.json
+src/lib/openapi/generated

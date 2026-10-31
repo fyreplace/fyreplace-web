@@ -1,6 +1,6 @@
 import { t } from 'i18next';
 import { json, type RequestHandler } from '@sveltejs/kit';
-import { env } from '$env/dynamic/public';
+import * as env from '$app/env/public';
 
 function makeIcons(suffix: string, purpose: string) {
 	return ['any', 48, 72, 96, 128, 192, 256, 512].map((size) => ({

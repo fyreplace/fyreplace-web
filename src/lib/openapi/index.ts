@@ -1,8 +1,8 @@
-import { dev } from '$app/environment';
-import { api } from '$lib/data/urls.json';
-import { getStoredItem, setStoredItem } from '$lib/storage';
-import { DisplayableError, eventBus } from '$lib/events';
-import { makeId, sleep } from '$lib/utils';
+import { dev } from '$app/env';
+import { api } from '#lib/data/urls.json';
+import { getStoredItem, setStoredItem } from '#lib/storage';
+import { DisplayableError, eventBus } from '#lib/events';
+import { makeId, sleep } from '#lib/utils';
 import {
 	Configuration,
 	EmailsEndpointApi,
@@ -49,11 +49,11 @@ async function makeConfiguration() {
 }
 
 async function getBaseUrl() {
-	const { env } = await import('$env/dynamic/public');
+	const { PUBLIC_SENTRY_ENVIRONMENT } = await import('$app/env/public');
 
 	if (dev) {
 		return api.local;
-	} else if (env.PUBLIC_SENTRY_ENVIRONMENT === 'main') {
+	} else if (PUBLIC_SENTRY_ENVIRONMENT === 'main') {
 		return api.main;
 	} else {
 		return api.dev;

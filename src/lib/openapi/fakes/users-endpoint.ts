@@ -1,4 +1,4 @@
-import { makeId } from '$lib/utils';
+import { makeId } from '#lib/utils';
 import {
 	Rank,
 	type ApiResponse,
@@ -166,9 +166,7 @@ export default class FakeUsersEndpointApi implements UsersEndpointApiInterface {
 		throw new Error('Method not implemented.');
 	}
 
-	createUserRequestOpts(
-		requestParameters: CreateUserRequest
-	): Promise<RequestOpts> {
+	createUserRequestOpts(requestParameters: CreateUserRequest): Promise<RequestOpts> {
 		throw new Error('Method not implemented.');
 	}
 
@@ -220,9 +218,7 @@ export default class FakeUsersEndpointApi implements UsersEndpointApiInterface {
 		throw new Error('Method not implemented.');
 	}
 
-	listBlockedUsersRequestOpts(
-		requestParameters: ListBlockedUsersRequest
-	): Promise<RequestOpts> {
+	listBlockedUsersRequestOpts(requestParameters: ListBlockedUsersRequest): Promise<RequestOpts> {
 		throw new Error('Method not implemented.');
 	}
 
@@ -246,9 +242,7 @@ export default class FakeUsersEndpointApi implements UsersEndpointApiInterface {
 		throw new Error('Method not implemented.');
 	}
 
-	setCurrentUserBioRequestOpts(
-		requestParameters: SetCurrentUserBioRequest
-	): Promise<RequestOpts> {
+	setCurrentUserBioRequestOpts(requestParameters: SetCurrentUserBioRequest): Promise<RequestOpts> {
 		throw new Error('Method not implemented.');
 	}
 
@@ -259,9 +253,7 @@ export default class FakeUsersEndpointApi implements UsersEndpointApiInterface {
 		throw new Error('Method not implemented.');
 	}
 
-	setUserBannedRequestOpts(
-		requestParameters: SetUserBannedRequest
-	): Promise<RequestOpts> {
+	setUserBannedRequestOpts(requestParameters: SetUserBannedRequest): Promise<RequestOpts> {
 		throw new Error('Method not implemented.');
 	}
 
@@ -272,9 +264,7 @@ export default class FakeUsersEndpointApi implements UsersEndpointApiInterface {
 		throw new Error('Method not implemented.');
 	}
 
-	setUserBlockedRequestOpts(
-		requestParameters: SetUserBlockedRequest
-	): Promise<RequestOpts> {
+	setUserBlockedRequestOpts(requestParameters: SetUserBlockedRequest): Promise<RequestOpts> {
 		throw new Error('Method not implemented.');
 	}
 
@@ -285,9 +275,7 @@ export default class FakeUsersEndpointApi implements UsersEndpointApiInterface {
 		throw new Error('Method not implemented.');
 	}
 
-	setUserReportedRequestOpts(
-		requestParameters: SetUserReportedRequest
-	): Promise<RequestOpts> {
+	setUserReportedRequestOpts(requestParameters: SetUserReportedRequest): Promise<RequestOpts> {
 		throw new Error('Method not implemented.');
 	}
 }

@@ -20,8 +20,7 @@
 
 <label class="text-area">
 	<span>{label}</span>
-	<textarea {name} {placeholder} {disabled} maxlength={maxLength} bind:value
-	></textarea>
+	<textarea {name} {placeholder} {disabled} maxlength={maxLength} bind:value></textarea>
 </label>
 
 <style lang="scss">

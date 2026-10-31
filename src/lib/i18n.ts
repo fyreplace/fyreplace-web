@@ -1,4 +1,4 @@
-import translations from '$lib/data/translations.json';
+import translations from '#lib/data/translations.json';
 
 function getQuality(language: string) {
 	return parseFloat(language.split('q=')[1] || '1');

@@ -1,7 +1,7 @@
 import i18next from 'i18next';
-import { browser, dev } from '$app/environment';
-import { getOptimalLanguage } from '$lib/i18n';
-import translations from '$lib/data/translations.json';
+import { browser, dev } from '$app/env';
+import { getOptimalLanguage } from '#lib/i18n';
+import translations from '#lib/data/translations.json';
 import type { LayoutLoad } from './$types';
 
 export const load = (async (params) => {
