@@ -70,7 +70,7 @@
 						return new DisplayableError('login.errors.sendEmail.403');
 
 					case 404:
-						return new DisplayableError('login.errors.userNotFound');
+						return new DisplayableError('login.errors.sendEmail.404');
 
 					default:
 						return new DisplayableError();
@@ -97,7 +97,7 @@
 						return new DisplayableError('account.errors.createToken.400');
 
 					case 404:
-						return new DisplayableError('login.errors.userNotFound');
+						return new DisplayableError('login.errors.createToken.404');
 
 					default:
 						return new DisplayableError();
