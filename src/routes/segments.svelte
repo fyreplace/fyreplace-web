@@ -17,7 +17,7 @@
 <SavedValue name="account.isWaitingForRandomCode" bind:value={isWaitingForRandomCode} />
 <CurrentDestination bind:destination={currentDestination} />
 
-<div class="segments">
+<div class="segments" style:grid-template-columns="repeat({destinations.length}, 1fr)">
 	<span class="border"></span>
 	{#each destinations as destination}
 		<a
@@ -38,7 +38,6 @@
 	.segments {
 		position: relative;
 		display: grid;
-		grid-template-columns: repeat(2, 1fr);
 	}
 
 	.border {
