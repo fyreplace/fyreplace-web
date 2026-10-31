@@ -6,10 +6,11 @@ function getQuality(language: string) {
 
 export function getLanguages(request: Request) {
 	return (request.headers.get('accept-language') ?? '')
-		.split(';')
+		.split(',')
+		.map((entry) => entry.trim())
 		.sort((a, b) => getQuality(b) - getQuality(a))
-		.flatMap((language) => language.split(','))
-		.filter((language) => !language.includes('q='));
+		.map((entry) => entry.split(';')[0]!.trim())
+		.filter((language) => language !== '');
 }
 
 export function getOptimalLanguage(languages: readonly string[]) {
