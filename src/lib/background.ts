@@ -11,7 +11,7 @@ export function scheduleTokenRefresh() {
 }
 
 async function refreshToken() {
-	setTimeout(scheduleTokenRefresh, 1000 * 60 * 60 * 24);
+	setTimeout(refreshToken, 1000 * 60 * 60 * 24);
 
 	if (!getStoredItem('connection.token')) {
 		return;
