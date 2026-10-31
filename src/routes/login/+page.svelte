@@ -97,7 +97,7 @@
 						return new DisplayableError('account.errors.createToken.400');
 
 					case 404:
-						return new DisplayableError('login.errors.404');
+						return new DisplayableError('login.errors.createToken.404');
 
 					default:
 						return new DisplayableError();
