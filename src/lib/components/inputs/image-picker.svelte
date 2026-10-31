@@ -40,7 +40,7 @@
 <label {title} class="image-picker" ondragover={onDragOver} ondrop={onDrop}>
 	<input
 		type="file"
-		accept="image/jpeg,image/png,image/wepb"
+		accept="image/jpeg,image/png,image/webp"
 		class="input"
 		oninput={onInput}
 		bind:this={input}
