@@ -22,7 +22,7 @@ import {
 import { fail } from './utils';
 
 export default class FakeUsersEndpointApi implements UsersEndpointApiInterface {
-	static readonly badUsername = 'used-username';
+	static readonly badUsername = 'bad-username';
 	static readonly reservedUsername = 'reserved-username';
 	static readonly usedUsername = 'used-username';
 	static readonly passwordUsername = 'password-username';
