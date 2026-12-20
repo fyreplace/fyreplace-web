@@ -25,7 +25,7 @@
 		"@eslint/js": "^10",
 		"@openapitools/openapi-generator-cli": "^2",
 		"@playwright/test": "^1",
-		"@sveltejs/adapter-auto": "^9",
+		"@sveltejs/adapter-auto": "^10",
 		"@sveltejs/adapter-node": "^6",
 		"@sveltejs/kit": "^3",
 		"@sveltejs/vite-plugin-svelte": "^7",
